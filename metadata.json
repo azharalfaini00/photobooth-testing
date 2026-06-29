@@ -1,0 +1,6 @@
+{
+  "name": "Desktop Photobooth Studio",
+  "description": "A premium desktop photobooth application with automated countdown, retro frames, custom background themes, instant printing, AI-powered beauty filters, and QR code sharing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
